@@ -1,0 +1,36 @@
+{
+"name" : "Kurolenya Valeria",
+"phoneNumber" : "+375336011937",
+"email" : "valeri.88.tkach@gmail.com",
+"experience" : [
+{"company" : "Belorusneft",
+"position" : "operator",
+"workExperience" : "2010-2020"}
+],
+"education" : [
+{"name" : "Minsk trade college. Branch of the BTEU",
+"specialization" : "commercial activities",
+"graduationYear" : 2010},
+
+{"name" : "Slutsk state college",
+"specialization" : "trade bussiness",
+"graduationYear" : 2008}
+],
+"location" : "Minsk",
+"courses" : [
+{"name" : "Testing. Entry level",
+"year" : 2026},
+{"name" : "Testing. Advanced level",
+"year" : 2026}
+],
+"languages" : [
+{"name" : "russian",
+"level" : "native"},
+
+{"name" : "hungarian",
+"level" : "B1"},
+
+{"name" : "english",
+"level" : "A1"}
+]
+}
